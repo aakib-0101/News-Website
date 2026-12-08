@@ -154,19 +154,21 @@ export default function Dashboard() {
     if (user && user._id && page === "dashboard") fetchNews();
   }, [user, page]);
 
-  useEffect(() => {
+ useEffect(() => {
     const fetchUsers = async () => {
       try {
         const token = localStorage.getItem("token");
-        const response = await axios.get("${import.meta.env.VITE_API_URL}/user", { headers: { Authorization: `Bearer ${token}` } });
-        setUsersList(response.data);
+        const baseUrl = (import.meta.env.VITE_API_URL || "https://dailynews-backend.onrender.com").replace(/\/$/, "");
+        const response = await axios.get(`${baseUrl}/user`, {
+          headers: { Authorization: `Bearer ${token}` }
+        });
+        setUsersList(Array.isArray(response.data) ? response.data : []);
       } catch (error) {
         console.error("Error fetching users", error);
       }
     };
     if (user?.isSuperAdmin) fetchUsers();
   }, [user]);
-
   useEffect(() => {
     setCurrentPage(1);
   }, [search, categoryFilter]);
