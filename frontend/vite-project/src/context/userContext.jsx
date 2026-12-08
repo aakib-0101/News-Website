@@ -7,7 +7,7 @@ function UserProvider({ children }) {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  useEffect(() => {
+useEffect(() => {
     const fetchProfile = async () => {
       const token = localStorage.getItem("token");
 
@@ -17,22 +17,25 @@ function UserProvider({ children }) {
       }
 
       try {
-        const response = await axios.get('${import.meta.env.VITE_API_URL}/user/me', {
+        const baseUrl = (import.meta.env.VITE_API_URL || "https://dailynews-backend.onrender.com").replace(/\/$/, "");
+        const response = await axios.get(`${baseUrl}/user/me`, {
           headers: { Authorization: `Bearer ${token}` }
         });
-        
+
         setUser(response.data);
       } catch (error) {
-        localStorage.removeItem("token");
-        setUser(null);
+        console.error("/user/me failed:", error.response?.status, error.response?.data || error.message);
+        if (error.response?.status === 401) {
+          localStorage.removeItem("token");
+          setUser(null);
+        }
       } finally {
-        setLoading(false); 
+        setLoading(false);
       }
     };
 
     fetchProfile();
   }, []);
-
   function login(userData, token) {
     setUser(userData);
     if (token) {
