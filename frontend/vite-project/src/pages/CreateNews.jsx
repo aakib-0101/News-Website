@@ -134,7 +134,7 @@ const CreateNews = ({ onBack, onCreate }) => {
 
     try {
       const token = localStorage.getItem("token");
-      const response = await axios.post('${import.meta.env.VITE_API_URL}/news', payload, {
+      const response = await axios.post('/news', payload, {
         headers: { Authorization: `Bearer ${token}` }
       });
       onCreate(response.data);

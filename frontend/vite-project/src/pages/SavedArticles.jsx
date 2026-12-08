@@ -19,7 +19,7 @@ const SavedArticles = () => {
     const loadBookmarkedArticles = async () => {
       try {
         // Fetch all news from your backend
-        const response = await axios.get('${import.meta.env.VITE_API_URL}/news');
+        const response = await axios.get('/news');
         const allNews = response.data.news || response.data;
         
         // Match the full article objects to the raw IDs stored in the user's bookmarks array
