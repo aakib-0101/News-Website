@@ -17,7 +17,7 @@ function UserProvider({ children }) {
       }
 
       try {
-        const response = await axios.get("${import.meta.env.VITE_API_URL}/user/me", {
+        const response = await axios.get('${import.meta.env.VITE_API_URL}/user/me', {
           headers: { Authorization: `Bearer ${token}` }
         });
         
