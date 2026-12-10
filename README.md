@@ -271,5 +271,5 @@ Open the local URL displayed in your terminal.
 [View DailyNews Repository](https://github.com/aakib-0101/News-Website)
 
 ---
-
-\<p align="center">   \<b>⭐ If you like DailyNews, consider giving the repository a star!\</b>   \<br/>   Built with ❤️ using the MERN Stack. \</p>
+⭐ If you like DailyNews, consider giving the repository a star!
+Built with ❤️ using the MERN Stack.
