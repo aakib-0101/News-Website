@@ -1,332 +1,275 @@
-Note: The backend runs on Render's free tier. After a period of inactivity, the first request may take approximately 30–50 seconds to respond while the server starts.
+# 🗞️ DailyNews
 
-✨ What Makes DailyNews Special?
+### A Modern Full-Stack News Publishing Platform
 
-DailyNews is designed to provide more than just a news-reading interface. It combines the experience of a digital newspaper with the functionality of a modern publishing system.
+**Your News. Your Stories. Your Platform.**
 
-📰 A Seamless Reading Experience
+DailyNews is a full-stack news publishing and content management platform built using the MERN stack. It provides readers with a seamless news experience while giving editors and administrators powerful tools to create, manage, and publish content.
 
-Browse published news articles.
+\<p align="center">
+&#x20; \<a href="[https://news-website-zeta.vercel.app](https://news-website-zeta.vercel.app)">
+&#x20;   \<img src="[https://img.shields.io/badge/LIVE%20DEMO-Explore%20DailyNews-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/LIVE%20DEMO-Explore%20DailyNews-black?style=for-the-badge\&logo=vercel)" alt="Live Demo"/>
+&#x20; \</a>
+&#x20; \<a href="[https://dailynews-backend.onrender.com](https://dailynews-backend.onrender.com)">
+&#x20;   \<img src="[https://img.shields.io/badge/BACKEND-API%20LIVE-46E3B7?style=for-the-badge&logo=render](https://img.shields.io/badge/BACKEND-API%20LIVE-46E3B7?style=for-the-badge\&logo=render)" alt="Backend API"/>
+&#x20; \</a>
+\</p>
 
-Explore news through category-based filtering.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=flat-square\&logo=vite\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/JWT-Authentication-purple?style=flat-square&logo=jsonwebtokens](https://img.shields.io/badge/JWT-Authentication-purple?style=flat-square\&logo=jsonwebtokens)"/>
+\</p>
 
-Search for articles instantly.
+---
 
-Navigate content using pagination.
+## 🌐 Live Application
 
-Bookmark articles and save favorites.
+| Service         | Link                                                    |
+| --------------- | ------------------------------------------------------- |
+| **Frontend**    | [Visit DailyNews](https://news-website-zeta.vercel.app) |
+| **Backend API** | [View API](https://dailynews-backend.onrender.com)      |
 
-Enjoy a clean, newspaper-inspired interface.
+> **Note:** The backend is hosted on Render's free tier. After inactivity, the first request may take approximately 30–50 seconds while the server starts.
 
-✍️ Powerful Article Editor
+---
 
-Create and publish rich-content articles.
+## ✨ Features & Capabilities
 
-Build articles using modular content blocks.
+### 📰 1. Modern News Reading Experience
 
-Format text with bold, italic, and underline.
+- Browse the latest published articles.
+- Filter news by categories.
+- Search articles instantly.
+- Navigate through articles with pagination.
+- Bookmark and save favorite stories.
+- Enjoy a clean, newspaper-inspired interface.
 
-Add hyperlinks and external resources.
+### ✍️ 2. Advanced Block-Based Article Editor
 
-Upload and insert images.
+- Create and publish rich-content articles.
+- Build articles using modular content blocks.
+- Format text using **Bold, Italic and Underline**.
+- Insert hyperlinks and external resources.
+- Upload and display images.
+- Add video uploads and YouTube embeds.
+- Preview articles before publishing.
 
-Support video uploads and YouTube embeds.
+### 📂 3. Draft & Publishing Management
 
-Preview content before publishing.
+- Create and edit articles.
+- Save unfinished articles as drafts.
+- Preview content before publishing.
+- Update previously published stories.
+- Manage the publishing workflow.
 
-📂 Complete Publishing Workflow
+### 🔐 4. Secure Authentication System
 
-Create and manage articles.
+- JWT-based authentication.
+- Password hashing using bcrypt.
+- Protected routes and role-based permissions.
+- Persistent login sessions.
+- Controlled access to administrative features.
 
-Save unfinished articles as drafts.
+### 👑 5. Super Admin Dashboard
 
-Edit existing content.
+- Manage platform-wide articles.
+- Delete articles across the platform.
+- View registered users.
+- Promote or demote user roles.
+- Manage publishing permissions.
 
-Preview changes before publishing.
+---
 
-Publish stories when they are ready.
+## 🛡️ Role-Based Access Control
 
-🔐 Secure Authentication
+DailyNews features three distinct user roles, each with its own permissions and responsibilities.
 
-JWT-based authentication.
+### 👤 Reader
 
-Password hashing using bcrypt.
+\<sub>Access level: Content consumption\</sub>
 
-Protected routes and role-based permissions.
+- Read published news.
+- Browse and search articles.
+- Filter articles by category.
+- Bookmark favorite stories.
 
-Persistent login sessions across page refreshes.
+### ✍️ News Editor
 
-Secure access to administrative features.
-
-👑 Super Admin Dashboard
-
-Access platform-wide content management.
-
-Manage published articles.
-
-Delete articles across the platform.
-
-View registered users.
-
-Promote or demote user roles.
-
-Maintain control over publishing permissions.
-
-🛡️ Role-Based Access Control
-
-DailyNews implements a three-level permission system to separate reading, publishing, and platform administration.
-
-Feature
-
-Reader
-
-Editor
-
-Super Admin
-
-Browse published news
-
-✅
-
-✅
-
-✅
-
-Search and filter articles
-
-✅
-
-✅
-
-✅
-
-Bookmark articles
-
-✅
-
-✅
-
-✅
-
-Create articles
-
-❌
-
-✅
-
-✅
-
-Edit own articles
-
-❌
-
-✅
-
-✅
-
-Save drafts
-
-❌
-
-✅
-
-✅
-
-Manage all platform articles
-
-❌
-
-❌
-
-✅
-
-Delete any article
-
-❌
-
-❌
-
-✅
-
-Manage user roles
-
-❌
-
-❌
-
-✅
-
-🧰 Technology Stack
-
-Built using modern technologies from the JavaScript ecosystem.
-
-Layer
-
-Technology
-
-Frontend
-
-React.js
-
-Build Tool
-
-Vite
-
-Routing
-
-React Router
-
-API Communication
-
-Axios
-
-State Management
-
-Context API
-
-Backend
-
-Node.js
-
-Server Framework
-
-Express.js
-
-Database
-
-MongoDB
-
-ODM
-
-Mongoose
-
-Authentication
-
-JWT
-
-Password Security
-
-bcrypt
-
-Validation
-
-Express Validator
-
-Media Storage
-
-Cloudinary
-
-Frontend Deployment
-
-Vercel
-
-Backend Deployment
-
-Render
-
-🏗️ Project Architecture
-
+\<sub>Access level: Content creation and publishing\</sub>
+
+- All Reader permissions.
+- Create new articles.
+- Edit own articles.
+- Save articles as drafts.
+- Publish and manage own content.
+
+### 👑 Super Admin
+
+\<sub>Access level: Complete platform administration\</sub>
+
+- All Reader and Editor permissions.
+- Manage all platform articles.
+- Edit and delete any article.
+- View registered users.
+- Promote or demote user roles.
+- Control platform-wide publishing access.
+
+### Permission Comparison
+
+| Permissions            | 👤 Reader | ✍️ Editor | 👑 Super Admin |
+| :--------------------- | :-------: | :-------: | :------------: |
+| Read published news    |     ✅     |     ✅     |        ✅       |
+| Search and filter news |     ✅     |     ✅     |        ✅       |
+| Bookmark articles      |     ✅     |     ✅     |        ✅       |
+| Create articles        |     —     |     ✅     |        ✅       |
+| Edit own articles      |     —     |     ✅     |        ✅       |
+| Save drafts            |     —     |     ✅     |        ✅       |
+| Publish articles       |     —     |     ✅     |        ✅       |
+| Manage all articles    |     —     |     —     |        ✅       |
+| Delete any article     |     —     |     —     |        ✅       |
+| View registered users  |     —     |     —     |        ✅       |
+| Manage user roles      |     —     |     —     |        ✅       |
+
+---
+
+## 🧰 Technology Stack
+
+| Category              | Technologies         |
+| :-------------------- | :------------------- |
+| **Frontend**          | React.js, Vite       |
+| **Routing**           | React Router         |
+| **State Management**  | Context API          |
+| **API Communication** | Axios                |
+| **Backend**           | Node.js, Express.js  |
+| **Database**          | MongoDB, Mongoose    |
+| **Authentication**    | JSON Web Token (JWT) |
+| **Password Security** | bcrypt               |
+| **Validation**        | Express Validator    |
+| **Media Storage**     | Cloudinary           |
+| **Frontend Hosting**  | Vercel               |
+| **Backend Hosting**   | Render               |
+
+---
+
+## 🏗️ Project Structure
+
+```text
 DailyNews/
 │
 ├── index.js
 ├── package.json
 ├── .env
+├── README.md
 │
-├── client/
-│   └── vite-project/
-│       ├── public/
-│       ├── src/
-│       │   ├── components/
-│       │   ├── pages/
-│       │   ├── context/
-│       │   ├── assets/
-│       │   └── App.jsx
-│       ├── package.json
-│       └── .env
-│
-└── README.md
+└── frontend/
+    └── vite-project/
+        ├── public/
+        ├── src/
+        │   ├── components/
+        │   ├── pages/
+        │   ├── context/
+        │   ├── assets/
+        │   └── App.jsx
+        ├── package.json
+        └── .env
+```
 
-The structure above represents the main application layout. Additional files and folders may vary.
+*Note: This is an illustrative overview of the main application structure.*
 
-🚀 Getting Started
+---
 
-Want to run DailyNews locally? Follow these steps.
+## 🚀 Installation & Setup
 
-Prerequisites
+Follow these steps to run DailyNews locally.
 
-Make sure you have installed:
+### Prerequisites
 
-Node.js
+- Node.js
+- MongoDB connection string
+- Git
 
-MongoDB
+### 1. Clone the Repository
 
-Git
-
-1. Clone the Repository
-
+```bash
 git clone https://github.com/aakib-0101/News-Website.git
 cd News-Website
+```
 
-2. Install Backend Dependencies
+### 2. Install Backend Dependencies
 
+```bash
 npm install
+```
 
-3. Configure Backend Environment
+### 3. Configure Backend Environment
 
-Create a .env file in the project root.
+Create a `.env` file in the root directory.
 
+```env
 PORT=3000
 MONGO_URI=your_mongodb_connection_string
+```
 
-Add any additional credentials required by your media-storage configuration.
+Add other required environment variables for authentication and media storage as configured in your backend.
 
-4. Start the Backend
+### 4. Start the Backend
 
+```bash
 npm start
+```
 
-5. Install Frontend Dependencies
+### 5. Install Frontend Dependencies
 
-Open a new terminal:
+Open another terminal:
 
-cd client/vite-project
+```bash
+cd frontend/vite-project
 npm install
+```
 
-6. Configure Frontend Environment
+### 6. Configure Frontend Environment
 
-Create a .env file inside client/vite-project.
+Create a `.env` file inside `frontend/vite-project`.
 
+```env
 VITE_API_URL=http://localhost:3000
+```
 
-7. Start the Frontend
+### 7. Start the Frontend
 
+```bash
 npm run dev
+```
 
-Open the local URL displayed by Vite in your browser.
+Open the local URL displayed in your terminal.
 
-🔮 Future Improvements
+---
 
-Potential additions to make the platform even more powerful:
+## 🔮 Future Enhancements
 
-Real-time breaking news notifications.
+- Real-time breaking news notifications.
+- Advanced analytics dashboard.
+- Article readership statistics.
+- Social media sharing integration.
+- Editorial scheduling.
+- AI-powered article recommendations.
 
-Advanced analytics dashboard.
+---
 
-Article view statistics.
+## 👨‍💻 Developer
 
-Social media sharing integration.
+### Mohd Aakib
 
-Advanced editorial scheduling.
+**Full-Stack Developer | MERN Stack Enthusiast**
 
-AI-powered article recommendations.
 
-👨‍💻 Developer
 
-Mohd Aakib
+[View DailyNews Repository](https://github.com/aakib-0101/News-Website)
 
-Full-Stack Developer | MERN Stack Enthusiast
+---
 
-Built with ❤️ using React, Node.js, Express, and MongoDB.
-
-<p align="center">   <a href="https://github.com/aakib-0101">     <img src="https://img.shields.io/badge/GitHub-Mohd_Aakib-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>   </a>   <a href="https://github.com/aakib-0101/News-Website">     <img src="https://img.shields.io/badge/Repository-DailyNews-blue?style=for-the-badge&logo=github" alt="GitHub Repository"/>   </a> </p>
-
-<p align="center">   ⭐ If you find DailyNews interesting, consider giving this repository a star!   <br/>   <b>Thanks for visiting DailyNews.</b> </p>
+\<p align="center">   \<b>⭐ If you like DailyNews, consider giving the repository a star!\</b>   \<br/>   Built with ❤️ using the MERN Stack. \</p>
