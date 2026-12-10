@@ -6,24 +6,24 @@
 
 DailyNews is a full-stack news publishing and content management platform built using the MERN stack. It provides readers with a seamless news experience while giving editors and administrators powerful tools to create, manage, and publish content.
 
-\<p align="center">
-&#x20; \<a href="[https://news-website-zeta.vercel.app](https://news-website-zeta.vercel.app)">
-&#x20;   \<img src="[https://img.shields.io/badge/LIVE%20DEMO-Explore%20DailyNews-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/LIVE%20DEMO-Explore%20DailyNews-black?style=for-the-badge\&logo=vercel)" alt="Live Demo"/>
-&#x20; \</a>
-&#x20; \<a href="[https://dailynews-backend.onrender.com](https://dailynews-backend.onrender.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/BACKEND-API%20LIVE-46E3B7?style=for-the-badge&logo=render](https://img.shields.io/badge/BACKEND-API%20LIVE-46E3B7?style=for-the-badge\&logo=render)" alt="Backend API"/>
-&#x20; \</a>
-\</p>
+# 🗞️ DailyNews
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=flat-square\&logo=vite\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/JWT-Authentication-purple?style=flat-square&logo=jsonwebtokens](https://img.shields.io/badge/JWT-Authentication-purple?style=flat-square\&logo=jsonwebtokens)"/>
-\</p>
+### A Modern Full-Stack News Publishing Platform
 
+**Your News. Your Stories. Your Platform.**
+
+A full-stack news publishing and content management platform built using the MERN stack.
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Explore_DailyNews-black?style=for-the-badge&logo=vercel)](https://news-website-zeta.vercel.app)
+
+[![Backend API](https://img.shields.io/badge/BACKEND-API_LIVE-46E3B7?style=for-the-badge&logo=render)](https://dailynews-backend.onrender.com)
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-Authentication-purple?style=flat-square&logo=jsonwebtokens)
 ---
 
 ## 🌐 Live Application
